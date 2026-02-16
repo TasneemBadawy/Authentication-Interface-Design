@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    
+    margin-top: 1%;
+}
+body{
+    background-color: rgb(15, 15, 130 );
+     display: flex;
+     flex-direction: row;
+}
+#image{
+    width: 750px;;
+     min-height: 700px;
+    
+    background-image: url(Skeleton.jpg);
+    background-size: cover;
+    border-radius: 2% 1% 1% 2%;
+    margin-left: 2%;
+     transition: 0.3s ease;
+}
+#image:hover{
+    transform:  scale(1.1 , 1.1);
+}
+#log-in{
+      width: 40%;;
+     min-height: 700px;
+     background-color: aliceblue;
+     margin-left: 5%;
+     border-radius: 3%;   
+     position: relative;
+}
+#skeleton{
+ position: absolute;
+ top:0;
+ width:60px;
+ margin:20px 0 0 20px;
+  transition: 0.3s ease;
+}
+#skeleton:hover{
+  transform:  scale(1.1 , 1.1);
+}
+
+#content{
+    position: absolute;
+    top:25%;
+    left:30%;
+}
+#content h3{
+    color:rgb(44, 44, 186);
+    font-weight: 700;
+   font-size: 30px;
+}
+#content h4{
+    color: rgb(84, 84, 233);
+    font-size: 25px;
+}
+#input{
+    margin-top: 10%;
+    transition: 
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.2s ease;
+}
+input:focus {
+    border-color: #2d096c;
+    box-shadow: 0 0 0 3px rgba(10, 37, 156, 0.2);
+    transform: scale(1.03);
+}
+.labels{
+    display:inline-block;
+    margin-bottom:2%;
+    color:rgb(6, 6, 74);
+    font-weight: bolder;
+    font-size: 20px;
+}
+#email , #pass{
+    display:inline-block;
+    margin-bottom:2%;
+    text-align: center;
+    color: rgb(217, 206, 206);
+    border: 2px solid black;
+    border-radius: 8%;
+    height: 35px;
+    width: 250px;
+}
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#rl{
+    color:rgb(6, 6, 74);
+    font-size: 15px;
+    font-weight: bolder;
+}
+#remember{
+    margin-top: 2%;
+    height: 20px;
+    width: 20px;
+}
+#logging{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+     height: 40px;
+    width: 300px;
+    background-color: rgb(18, 18, 123);
+    color: aliceblue;
+    font-size: 25px;
+    border: 2px solid black;
+    transition: 0.3s ease;
+}
+#logging:hover{
+    transform:  scale(1.1 , 1.1);
+}
+
+
